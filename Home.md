@@ -45,3 +45,14 @@
 | 02. | The dimensions of the machine should be within      |
 | 03. | The maximum weight of the machine should be    |
 | 04. | The machine should work for 3 hours continuously. |
+
+**1.5 Establish Functions**
+
+| Sl No. | Functions |
+| 01. | Provision for putting the waste materials. |
+| 02. | Holding the waste materials. |
+| 03. | Cutting the waste materials. | 
+| 04. | Store the cut waste.
+| 05. | Provision to add soil. |
+| 06. | Mixing the cut materials and soil. |
+| 07. | Provision to give out the product. |
