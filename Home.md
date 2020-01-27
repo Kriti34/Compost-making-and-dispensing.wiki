@@ -13,7 +13,7 @@
 | 07. | What can be the maximum weight of the machine?	|  | Constraint |
 | 08. | Should there be an indication after the process is completed? |	Yes | Objective |
 | 09. | Which materials should be used?	| The materials used should have light weight. | Objective |
-| 10. | Do you require a battery backup? |	| Objective |
+| 10. | Do you require a battery backup? | No | Objective |
 | 11. | How much volume should it be able to contain? |  | Objective |
 | 12. | Will the machine be kept inside or outside the shelter?	| Outside | Objective |
 
@@ -25,4 +25,15 @@
 | 02. | Materials to be used | The materials used should have light weight |
 | 03. | Cost | The machine should be constructed with minimum budget |
 | 04. | Dimension | |
+
+**1.3 Identifying Client's Objectives**
+
+| Sl No. | Objectives |
+| ------ | ---------- |
+| 01. | Machine should be semi-automatic. |
+| 02. | Machine should be user friendly. |  
+| 03. | Machine should take both wet waste and dry waste as input. |
+| 04. | Machine should be fixed. |
+| 05. | There should be an indication after the process is completed. |
+| 06. | The materials used in the machine should have light weight. |
 
