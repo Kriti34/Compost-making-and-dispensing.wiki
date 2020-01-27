@@ -16,3 +16,13 @@
 | 10. | Do you require a battery backup? |	| Objective |
 | 11. | How much volume should it be able to contain? |  | Objective |
 | 12. | Will the machine be kept inside or outside the shelter?	| Outside | Objective |
+
+**1.2 Basic Survey and requirements**
+
+|   | Observations from survey | Requirements |
+| - | ------------------------ | ------------ |
+| 01. | Time of operation | It should at least function for 3 hours continuously |
+| 02. | Materials to be used | The materials used should have light weight |
+| 03. | Cost | The machine should be constructed with minimum budget |
+| 04. | Dimension | |
+
