@@ -49,6 +49,7 @@
 **1.5 Establish Functions**
 
 | Sl No. | Functions |
+| ------ | --------- |
 | 01. | Provision for putting the waste materials. |
 | 02. | Holding the waste materials. |
 | 03. | Cutting the waste materials. | 
