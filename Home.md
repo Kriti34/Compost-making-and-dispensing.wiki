@@ -37,3 +37,11 @@
 | 05. | There should be an indication after the process is completed. |
 | 06. | The materials used in the machine should have light weight. |
 
+**Identify Constraints**
+
+| Sl No. | Constraints |
+| ------ | ----------- |
+| 01. | Cost of the machine should be within Rs. 5000 |
+| 02. | The dimensions of the machine should be within      |
+| 03. | The maximum weight of the machine should be    |
+| 04. | The machine should work for 3 hours continuously. |
