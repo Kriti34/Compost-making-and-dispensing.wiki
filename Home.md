@@ -60,5 +60,5 @@
 
 | Functions | Cutting | Storing | Preparation |
 | --------- | ------- | ------- | ----------- |
-| Cut the organic materials | Holding Compost | Dispensing |
-| Input of organic materials | Holding organic waste | Mixing of soil and organic compost |
+| 01. | Cut the organic materials | Holding Compost | Dispensing |
+| 02. | Input of organic materials | Holding organic waste | Mixing of soil and organic compost |
