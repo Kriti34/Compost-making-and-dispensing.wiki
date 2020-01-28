@@ -55,3 +55,10 @@
 | 04. | Provision to add soil. |
 | 05. | Mixing the cut materials and soil. |
 | 06. | Provision to give out the product. |
+
+**Function Tree**
+
+| Functions | Cutting | Storing | Preparation |
+| --------- | ------- | ------- | ----------- |
+| Cut the organic materials | Holding Compost | Dispensing |
+| Input of organic materials | Holding organic waste | Mixing of soil and organic compost |
