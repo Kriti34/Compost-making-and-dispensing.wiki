@@ -33,9 +33,8 @@
 | 01. | Machine should be semi-automatic. |
 | 02. | Machine should be user friendly. |  
 | 03. | Machine should take both wet waste and dry waste as input. |
-| 04. | Machine should be fixed. |
+| 04. | Machine should be static. |
 | 05. | There should be an indication after the process is completed. |
-| 06. | The materials used in the machine should have light weight. |
 
 **Identify Constraints**
 
