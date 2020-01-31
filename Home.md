@@ -61,3 +61,5 @@
 | ------- | ------- | ----------- |
 | Cut the organic materials | Holding Compost | Dispensing |
 | Input of organic materials | Holding organic waste | Mixing of soil and organic compost |
+
+![IMG-20200131-WA0006](https://user-images.githubusercontent.com/59859793/73516183-9a331200-441d-11ea-9cc0-c2a28e874949.jpg)
